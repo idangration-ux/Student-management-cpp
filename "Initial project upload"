@@ -1,0 +1,46 @@
+# Student Management — C++ (Practice)
+
+This is a simple C++ program that manages student details using `struct` and `enum`.
+
+## 📌 Features
+- Stores each student's:
+  - Full Name
+  - Age
+  - GPA
+  - Registration number
+  - Enrollment status
+  - Course
+- Supports multi-word names with `std::getline`.
+- Classifies GPA into:
+  - Disqualified
+  - Pass
+  - Second Lower Class
+  - Second Upper Class
+  - First Class
+- Prints details of all students with course information.
+
+## 🖥️ Example Usage
+When running the program, you’ll be asked to fill details for each student:
+```
+Fill details for student 1:
+Name: John Doe
+Age: 20
+Gpa: 3.5
+Registration number: BME123
+Enrollment status(1=YES,0=NO): 1
+Enter a course according to the choices(1=biomedical_engineering,2=electronics_engineering,3=electrical_engineering): 1
+```
+
+## ⚙️ How to Compile & Run
+Using g++:
+```bash
+g++ -std=c++17 main.cpp -o students
+./students
+```
+
+## 📂 Project Structure
+```
+student-management-cpp/
+ ├── main.cpp     # source code
+ └── README.md    # documentation
+```
